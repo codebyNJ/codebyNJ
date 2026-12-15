@@ -69,6 +69,15 @@ I'm an engineer who builds with a designer's eye, from model to interface. Final
 | <img src="assets/logos/org-tmf.webp" width="28" alt="Toyota Mobility Foundation" align="center"> | Smart Transit Challenge | Toyota Mobility Foundation | 🤝 Contributor |
 | <img src="assets/logos/org-mesa.webp" width="28" alt="Mesa" align="center"> | Mesa, agent-based modeling | Open source | 🤝 Contributor |
 
+### 06 &nbsp;Writing
+<sub>On AI coding agents, with numbers. All posts at [nijeeshnj.tech/writing](https://nijeeshnj.tech/writing) and [Medium](https://medium.com/@nijeesh10th).</sub>
+
+- [AI Coding Statistics 2026: 65% of Code Is AI-Assisted](https://medium.com/@nijeesh10th/ai-coding-statistics-2026-65-of-code-is-ai-assisted-and-checking-it-is-the-new-bottleneck-52ab569994d4)
+- [Claude Code in 2026: A Practical Guide to Cost, Context and Setup](https://medium.com/@nijeesh10th/claude-code-in-2026-a-practical-guide-to-cost-context-and-setup-from-someone-who-measured-it-e1c1e08f36e6)
+- [AI Coding Agent Security Checklist (2026)](https://medium.com/@nijeesh10th/ai-coding-agent-security-checklist-2026-10-settings-and-habits-based-on-real-incidents-b3cc13ff3e4b)
+- [How to Monitor Claude Code Token Usage in 2026](https://medium.com/@nijeesh10th/how-to-monitor-claude-code-token-usage-in-2026-4-ways-from-usage-to-a-live-dashboard-04622df3aae9)
+- [I Built htop for AI Coding Agents (minimo)](https://medium.com/@nijeesh10th/i-built-htop-for-ai-coding-agents-one-claude-code-session-burned-742m-tokens-558222e59a29)
+
 &nbsp;
 
 
