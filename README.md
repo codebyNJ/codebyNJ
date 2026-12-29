@@ -9,7 +9,7 @@
 
 I'm an engineer who builds with a designer's eye, from model to interface. Final-year CS student ('27), interned at **Ankor** and **Tech Mahindra**.
 
-<a href="https://linkedin.com/in/nijeesh-nj-062468285"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a> <a href="https://x.com/codebyNJ"><img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" alt="X"></a> <a href="mailto:nijeesh10th@gmail.com?subject=Hiring%20enquiry"><img src="https://img.shields.io/badge/Hire_me-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Hire me"></a> <a href="https://nijeeshnj.tech/Nijeesh_NJ_Resume.pdf"><img src="https://img.shields.io/badge/Resume-0a0a0a?style=for-the-badge&logo=readdotcv&logoColor=white" alt="Resume"></a> <a href="https://nijeeshnj.tech"><img src="https://img.shields.io/badge/nijeeshnj.tech-0a0a0a?style=for-the-badge&logo=googlechrome&logoColor=white" alt="nijeeshnj.tech"></a>
+<a href="https://linkedin.com/in/nijeesh-nj-062468285"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a> <a href="https://x.com/nijeeshnj"><img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" alt="X"></a> <a href="mailto:nijeesh10th@gmail.com?subject=Hiring%20enquiry"><img src="https://img.shields.io/badge/Hire_me-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Hire me"></a> <a href="https://nijeeshnj.fyi/Nijeesh_NJ_Resume.pdf"><img src="https://img.shields.io/badge/Resume-0a0a0a?style=for-the-badge&logo=readdotcv&logoColor=white" alt="Resume"></a> <a href="https://nijeeshnj.fyi"><img src="https://img.shields.io/badge/nijeeshnj.fyi-0a0a0a?style=for-the-badge&logo=googlechrome&logoColor=white" alt="nijeeshnj.fyi"></a>
 
 | **3** | **3** | **75+** | **7** |
 |:---:|:---:|:---:|:---:|
@@ -70,7 +70,7 @@ I'm an engineer who builds with a designer's eye, from model to interface. Final
 | <img src="assets/logos/org-mesa.webp" width="28" alt="Mesa" align="center"> | Mesa, agent-based modeling | Open source | 🤝 Contributor |
 
 ### 06 &nbsp;Writing
-<sub>On AI coding agents, with numbers. All posts at [nijeeshnj.tech/writing](https://nijeeshnj.tech/writing) and [Medium](https://medium.com/@nijeesh10th).</sub>
+<sub>On AI coding agents, with numbers. All posts at [nijeeshnj.fyi/writing](https://nijeeshnj.fyi/writing) and [Medium](https://medium.com/@nijeesh10th).</sub>
 
 - [AI Coding Statistics 2026: 65% of Code Is AI-Assisted](https://medium.com/@nijeesh10th/ai-coding-statistics-2026-65-of-code-is-ai-assisted-and-checking-it-is-the-new-bottleneck-52ab569994d4)
 - [Claude Code in 2026: A Practical Guide to Cost, Context and Setup](https://medium.com/@nijeesh10th/claude-code-in-2026-a-practical-guide-to-cost-context-and-setup-from-someone-who-measured-it-e1c1e08f36e6)
